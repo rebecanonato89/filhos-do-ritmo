@@ -80,3 +80,7 @@ Alternativa por linha de comando: `scripts/import.mjs` (veja o cabeçalho do arq
 docker cp filhos_do_ritmo:/data/backups ./backups-filhos
 ```
 Exporte também o CSV pelo painel com frequência. É a cópia que fica fora da VPS.
+
+## Uso de IA
+
+Este projeto foi feito com ajuda de IA.
